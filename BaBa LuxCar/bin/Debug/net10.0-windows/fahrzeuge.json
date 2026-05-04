@@ -1,0 +1,57 @@
+[
+  {
+    "FahrzeugID": "F362497",
+    "Marke": "Lamborghini",
+    "Modell": "Hurac\u00E1n",
+    "Baujahr": 2022,
+    "Farbe": "Gelb",
+    "Kilometerstand": 5000,
+    "LeasingRateProMonat": 2499,
+    "MietpreisProTag": 890,
+    "Status": 0
+  },
+  {
+    "FahrzeugID": "F363233",
+    "Marke": "Porsche",
+    "Modell": "911 Turbo",
+    "Baujahr": 2023,
+    "Farbe": "Schwarz",
+    "Kilometerstand": 3000,
+    "LeasingRateProMonat": 1899,
+    "MietpreisProTag": 650,
+    "Status": 1
+  },
+  {
+    "FahrzeugID": "F363233",
+    "Marke": "McLaren",
+    "Modell": "720S",
+    "Baujahr": 2022,
+    "Farbe": "Blau",
+    "Kilometerstand": 6000,
+    "LeasingRateProMonat": 2300,
+    "MietpreisProTag": 820,
+    "Status": 0
+  },
+  {
+    "FahrzeugID": "F363233",
+    "Marke": "Bentley",
+    "Modell": "Continental GT",
+    "Baujahr": 2023,
+    "Farbe": "Wei\u00DF",
+    "Kilometerstand": 2000,
+    "LeasingRateProMonat": 1750,
+    "MietpreisProTag": 600,
+    "Status": 2
+  },
+  {
+    "FahrzeugID": "F515686",
+    "Marke": "Audi",
+    "Modell": "R8",
+    "Baujahr": 2024,
+    "Farbe": "Gr\u00FCn",
+    "Kilometerstand": 1000,
+    "LeasingRateProMonat": 1500,
+    "MietpreisProTag": 500,
+    "Status": 0
+  }
+]
