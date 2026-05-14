@@ -7,6 +7,12 @@
     <Compile Update="Forms\KundeForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Forms\LeasingvertragForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MietvertragForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="MainForm.cs">
       <SubType>Form</SubType>
     </Compile>

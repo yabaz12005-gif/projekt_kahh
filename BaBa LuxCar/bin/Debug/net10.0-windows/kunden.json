@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "KundenID": "K112970",
+    "Vorname": "Dler",
+    "Nachname": "bazin",
+    "Email": "jfdsfdsk@gmail.com",
+    "Telefon": "12347",
+    "Adresse": "ahbbfbbajkf",
+    "Fuehrerschein": true
+  },
+  {
+    "KundenID": "K842181",
+    "Vorname": "snfdskf",
+    "Nachname": "kjngsdkng",
+    "Email": "skndfsndf@gmai.com",
+    "Telefon": "6589132",
+    "Adresse": "sdifsfkjf",
+    "Fuehrerschein": true
+  }
+]

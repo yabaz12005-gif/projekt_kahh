@@ -30,7 +30,7 @@
     "Kilometerstand": 6000,
     "LeasingRateProMonat": 2300,
     "MietpreisProTag": 820,
-    "Status": 0
+    "Status": 1
   },
   {
     "FahrzeugID": "F363233",
@@ -52,6 +52,6 @@
     "Kilometerstand": 1000,
     "LeasingRateProMonat": 1500,
     "MietpreisProTag": 500,
-    "Status": 0
+    "Status": 1
   }
 ]

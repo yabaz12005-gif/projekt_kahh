@@ -3,36 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\baba luxcar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\fahrzeugform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\fahrzeugform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\baba luxcar\\forms\\mietvertragform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\mietvertragform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\leasingvertragform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\leasingvertragform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\leasingvertragform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\leasingvertragform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\leasingvertragform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\leasingvertragform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\kundeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\kundeform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\kundeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\baba luxcar\\forms\\fahrzeugform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\fahrzeugform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\models\\mietvertrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\models\\mietvertrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\baba luxcar\\forms\\kundeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\kundeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\kundeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\kundeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\fahrzeugform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\forms\\fahrzeugform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\forms\\fahrzeugform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
@@ -41,14 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\models\\leasingvertrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\models\\leasingvertrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\models\\mietvertrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\models\\mietvertrag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\data\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|solutionrelative:baba luxcar\\data\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6721684E-3F53-57DF-F0F0-FF082A4A20D0}|BaBa LuxCar\\BaBa LuxCar.csproj|c:\\users\\yasinbazlamacci\\source\\repos\\baba luxcar\\baba luxcar\\models\\kunde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,57 +78,70 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "KundeForm.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
-              "RelativeToolTip": "BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "LeasingvertragForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\LeasingvertragForm.Designer.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\LeasingvertragForm.Designer.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\LeasingvertragForm.Designer.cs",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\LeasingvertragForm.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGYAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T21:02:54.812Z",
+              "WhenOpened": "2026-05-14T07:48:46.703Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "KundeForm.cs",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\KundeForm.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs",
-              "RelativeToolTip": "BaBa LuxCar\\Forms\\KundeForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAZAAAAAAAAAA==",
+              "Title": "LeasingvertragForm.cs",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\LeasingvertragForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\LeasingvertragForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\LeasingvertragForm.cs",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\LeasingvertragForm.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAADwv1sAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T21:02:56.48Z",
+              "WhenOpened": "2026-05-14T07:30:21.732Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "KundeForm.cs [Entwurf]",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\KundeForm.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs [Entwurf]",
-              "RelativeToolTip": "BaBa LuxCar\\Forms\\KundeForm.cs [Entwurf]",
+              "DocumentIndex": 6,
+              "Title": "LeasingvertragForm.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\LeasingvertragForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\LeasingvertragForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\LeasingvertragForm.cs [Entwurf]",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\LeasingvertragForm.cs [Entwurf]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T21:02:18.092Z",
+              "WhenOpened": "2026-05-14T07:22:23.116Z",
               "EditorCaption": " [Entwurf]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FahrzeugForm.cs [Entwurf]",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\FahrzeugForm.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.cs [Entwurf]",
-              "RelativeToolTip": "BaBa LuxCar\\Forms\\FahrzeugForm.cs [Entwurf]",
+              "DocumentIndex": 3,
+              "Title": "MietvertragForm.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\MietvertragForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\MietvertragForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\MietvertragForm.cs [Entwurf]",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\MietvertragForm.cs [Entwurf]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T10:48:28.753Z",
+              "WhenOpened": "2026-05-05T08:35:30.036Z",
               "EditorCaption": " [Entwurf]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\MainForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\MainForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\MainForm.cs",
+              "RelativeToolTip": "BaBa LuxCar\\MainForm.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:31:07.383Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -136,46 +157,81 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FahrzeugForm.cs",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\FahrzeugForm.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.cs",
-              "RelativeToolTip": "BaBa LuxCar\\Forms\\FahrzeugForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T10:44:39.163Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\MainForm.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\MainForm.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\MainForm.cs",
-              "RelativeToolTip": "BaBa LuxCar\\MainForm.cs",
-              "ViewState": "AgIAAIQAAAAAAAAAAADwv4wAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T08:31:07.383Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MainForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\MainForm.Designer.cs",
               "RelativeDocumentMoniker": "BaBa LuxCar\\MainForm.Designer.cs",
               "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\MainForm.Designer.cs",
               "RelativeToolTip": "BaBa LuxCar\\MainForm.Designer.cs",
-              "ViewState": "AgIAALYAAAAAAAAAAAAlwMsAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAiwHUBAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-04T10:46:17.94Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KundeForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\KundeForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:02:54.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "FahrzeugForm.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\FahrzeugForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.cs [Entwurf]",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\FahrzeugForm.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T10:48:28.753Z",
+              "EditorCaption": " [Entwurf]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Mietvertrag.cs",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Mietvertrag.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Models\\Mietvertrag.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Mietvertrag.cs",
+              "RelativeToolTip": "BaBa LuxCar\\Models\\Mietvertrag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T08:41:23.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KundeForm.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\KundeForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs [Entwurf]",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\KundeForm.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:02:18.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KundeForm.cs",
+              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs",
+              "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\KundeForm.cs",
+              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\KundeForm.cs",
+              "RelativeToolTip": "BaBa LuxCar\\Forms\\KundeForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:02:56.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "FahrzeugForm.resx",
               "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Forms\\FahrzeugForm.resx",
               "RelativeDocumentMoniker": "BaBa LuxCar\\Forms\\FahrzeugForm.resx",
@@ -187,7 +243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Leasingvertrag.cs",
               "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Leasingvertrag.cs",
               "RelativeDocumentMoniker": "BaBa LuxCar\\Models\\Leasingvertrag.cs",
@@ -199,31 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Mietvertrag.cs",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Mietvertrag.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Models\\Mietvertrag.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Mietvertrag.cs",
-              "RelativeToolTip": "BaBa LuxCar\\Models\\Mietvertrag.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAowCAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T08:41:23.441Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "DataManager.cs",
-              "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Data\\DataManager.cs",
-              "RelativeDocumentMoniker": "BaBa LuxCar\\Data\\DataManager.cs",
-              "ToolTip": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Data\\DataManager.cs",
-              "RelativeToolTip": "BaBa LuxCar\\Data\\DataManager.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAYwDQAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-04T08:44:44.874Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Kunde.cs",
               "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Kunde.cs",
               "RelativeDocumentMoniker": "BaBa LuxCar\\Models\\Kunde.cs",
@@ -235,7 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Fahrzeug.cs",
               "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\Models\\Fahrzeug.cs",
               "RelativeDocumentMoniker": "BaBa LuxCar\\Models\\Fahrzeug.cs",
@@ -247,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "BaBa LuxCar.csproj",
               "DocumentMoniker": "C:\\Users\\YasinBazlamacci\\source\\repos\\BaBa LuxCar\\BaBa LuxCar\\BaBa LuxCar.csproj",
               "RelativeDocumentMoniker": "BaBa LuxCar\\BaBa LuxCar.csproj",

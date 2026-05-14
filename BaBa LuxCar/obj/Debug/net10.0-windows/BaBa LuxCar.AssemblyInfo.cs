@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BaBa LuxCar")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdf41a1f2dcce7dc8379090116359fc4d72e4752")]
 [assembly: System.Reflection.AssemblyProductAttribute("BaBa LuxCar")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BaBa LuxCar")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

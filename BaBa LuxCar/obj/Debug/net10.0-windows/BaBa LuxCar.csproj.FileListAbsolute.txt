@@ -16,3 +16,6 @@ C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-
 C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-windows\BaBa_LuxCar.MainForm.resources
 C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-windows\BaBa_LuxCar.Forms.FahrzeugForm.resources
 C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-windows\BaBa_LuxCar.Forms.KundeForm.resources
+C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-windows\BaBa LuxCar.sourcelink.json
+C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-windows\BaBa_LuxCar.Forms.MietvertragForm.resources
+C:\Users\YasinBazlamacci\source\repos\BaBa LuxCar\BaBa LuxCar\obj\Debug\net10.0-windows\BaBa_LuxCar.Forms.LeasingvertragForm.resources
