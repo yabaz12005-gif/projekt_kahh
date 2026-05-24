@@ -10,6 +10,7 @@ namespace BaBa_LuxCar
         {
             InitializeComponent();
             this.Load += MainForm_Load;
+            this.WindowState = FormWindowState.Maximized;
         }
 
         private void MainForm_Load(object sender, EventArgs e)
@@ -49,7 +50,9 @@ namespace BaBa_LuxCar
                     }
                 }
             }
+            StatistikLaden();
         }
+
 
         private void btnNeu_Click(object sender, EventArgs e)
         {
@@ -196,6 +199,7 @@ namespace BaBa_LuxCar
         {
             dgvMiet.DataSource = null;
             dgvMiet.DataSource = DataManager.Mietvertraege;
+            StatistikLaden();
         }
 
         private void btnNeuMiet_Click(object sender, EventArgs e)
@@ -268,6 +272,7 @@ namespace BaBa_LuxCar
         {
             dgvLeasing.DataSource = null;
             dgvLeasing.DataSource = DataManager.Leasingvertraege;
+            StatistikLaden();
         }
 
         private void btnNeuLeasing_Click(object sender, EventArgs e)
@@ -357,6 +362,11 @@ namespace BaBa_LuxCar
 
             lblUmsatzLeasing.Text = DataManager.Leasingvertraege
                 .Sum(l => l.Gesamtbetrag).ToString("F2") + " €";
+        }
+
+        private void dgvFahrzeuge_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
         }
     }
 }

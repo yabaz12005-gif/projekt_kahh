@@ -12,7 +12,7 @@
 
         public Kunde()
         {
-            KundenID = "K" + DateTime.Now.Ticks.ToString().Substring(10, 6);
+            KundenID = "K" + Guid.NewGuid().ToString().Substring(0, 6).ToUpper();
         }
 
         public string GetFullName()

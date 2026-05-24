@@ -22,7 +22,7 @@
 
         public Fahrzeug()
         {
-            FahrzeugID = "F" + DateTime.Now.Ticks.ToString().Substring(10, 6);
+            FahrzeugID = "F" + Guid.NewGuid().ToString().Substring(0, 6).ToUpper();
             Status = FahrzeugStatus.Verfuegbar;
         }
 

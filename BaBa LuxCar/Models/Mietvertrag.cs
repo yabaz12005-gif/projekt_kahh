@@ -1,4 +1,6 @@
-﻿namespace BaBa_LuxCar.Models
+﻿using BaBa_LuxCar.Data;
+
+namespace BaBa_LuxCar.Models
 {
     public enum VertragStatus
     {
@@ -19,7 +21,7 @@
 
         public Mietvertrag()
         {
-            MietID = "M" + DateTime.Now.Ticks.ToString().Substring(10, 6);
+            MietID = "M" + Guid.NewGuid().ToString().Substring(0, 6).ToUpper();
             Status = VertragStatus.Aktiv;
         }
 
@@ -28,6 +30,24 @@
             int tage = (Enddatum - Startdatum).Days;
             Gesamtpreis = tage * mietpreisProTag;
             return Gesamtpreis;
+        }
+
+        public string FahrzeugName
+        {
+            get
+            {
+                var f = DataManager.Fahrzeuge.FirstOrDefault(x => x.FahrzeugID == FahrzeugID);
+                return f != null ? f.GetAnzeigeName() : FahrzeugID;
+            }
+        }
+
+        public string KundeName
+        {
+            get
+            {
+                var k = DataManager.Kunden.FirstOrDefault(x => x.KundenID == KundenID);
+                return k != null ? k.GetFullName() : KundenID;
+            }
         }
     }
 }
